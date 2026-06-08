@@ -1,0 +1,15 @@
+Phần 1: Người dùng login
+	- Hệ thống xác thực tài khoản theo username và password
+	- Tạo chuỗi jwt cho tài khoản đó và trả về
+
+1. Tạo class CustomUserDetails kế thừa UserDetails của Sring security
+2. Cài đặt lớp CustomUserDetailsService
+3. Cấu hình AuthenticationManger để xác thực theo username và password
+4. Cài đặt lớp JWTProvider có phương thức để sinh ra chuỗi jwt
+	- Thêm 1 số thông số để tạo chuỗi jwt trong file application.properties
+	- Tạo class JWTReponse để trả về chuỗi jwt + thông tin của tài khoản
+5. Cài đặt phương thức login trong UserService và trả về chuỗi token
+6. Cài đặt method POST - login ở AuthController
+
+
+Phần 2: Người dùng call api + chuỗi jwt

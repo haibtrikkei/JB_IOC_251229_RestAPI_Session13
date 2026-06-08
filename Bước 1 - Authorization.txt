@@ -1,0 +1,26 @@
+
+1. Thêm thư viện spring security vào project
+	- Add Starters để thêm thư viện spring security
+	- Thêm thư viện jbcrypt để mã hóa password
+	- Các thư viện của jwt
+		-> Có 3 thư viện
+
+2. Tạo các ORM:
+	Users
+	Role
+	-> 1 table được tự sinh khi định nghĩa @ManyToMany
+
+3. Tạo các interface repository
+
+4. Tạo lớp UserRegister chứa thông tin cần đăng ký tài khoản
+5. Tạo giao diện và lớp cài đặt UserService có hàm để đăng
+ký 1 tài khoản
+	- Cần cấu hình PassworEncoder
+
+6. Cài đặt lớp AuthController có method post để đăng ký tài khoản
+
+7. Cấu 1 phần nhỏ SecurityFilterChain để controller AuthController
+được phép chạy mà không cần xác thực
+
+
+
